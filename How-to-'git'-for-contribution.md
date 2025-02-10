@@ -1,5 +1,5 @@
 ## **Contributing a Feature (Short Version)**
-This guide summarizes contributing a feature when the project uses main directly (no develop branch).  
+This guide summarizes contributing a feature when the project uses main directly (no develop branch).  Google Gemini helped out with creating this text.
 
 ![git-strategy](https://github.com/user-attachments/assets/695b5c0b-fbe9-41f4-b80a-79bdda1900f2)
 
@@ -49,4 +49,4 @@ This guide summarizes contributing a feature when the project uses main directly
 2. Delete local branch: git branch \-d feature/name  
 3. Delete remote branch: git push origin \--delete feature/name
 
-**Key Points:** Sync often, write descriptive PRs, keep PRs small, test well, be patient. The key difference is syncing and branching from main instead of develop.
+**Key Points:** Sync often, write descriptive PRs, keep PRs small, test well, be patient. 
